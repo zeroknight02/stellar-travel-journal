@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070B1D">
+<meta name="app-build" content="64">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="星轨绘卷">
+<meta name="format-detection" content="telephone=no">
+<meta name="description" content="星轨绘卷 · Stellar Travel Journal，本地优先的个人旅行规划与管理软件，数据只存在本机">
+<title>星轨绘卷 · 旅行规划</title>
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" href="./assets/icons/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="./assets/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="./css/theme.css">
+<link rel="stylesheet" href="./css/base.css">
+<link rel="stylesheet" href="./css/layout.css">
+<link rel="stylesheet" href="./css/components.css">
+<link rel="stylesheet" href="./css/pages.css">
+<link rel="stylesheet" href="./css/responsive.css">
+</head>
+<body>
+
+<!-- ============ 启动页（品牌主视觉完整图，≤2 秒淡出，不阻塞进入） ============ -->
+<div id="splash" class="splash" aria-hidden="true">
+  <div class="splash-body">
+    <img class="splash-art" src="./assets/images/brand.jpg" alt="星轨绘卷 品牌主视觉">
+    <p class="splash-en">STELLAR&nbsp;&nbsp;TRAVEL&nbsp;&nbsp;JOURNAL</p>
+  </div>
+</div>
+
+<!-- ============ 应用外壳 ============ -->
+<div id="shell" class="shell">
+  <aside id="sidenav" class="sidenav" aria-label="主导航"></aside>
+  <div class="main">
+    <header id="topbar" class="topbar"></header>
+    <main id="app" class="app" role="main"></main>
+  </div>
+  <nav id="tabbar" class="tabbar" aria-label="主导航"></nav>
+</div>
+
+<div id="sheet-root"></div>
+<div id="toast-root" class="toast-root" aria-live="polite"></div>
+<div id="savebar" class="save-bar"></div>
+<div id="netbar" class="net-bar"></div>
+
+<noscript><p style="padding:24px;color:#F4F6FF">星轨绘卷需要启用 JavaScript 才能运行。</p></noscript>
+
+<!-- ============ 脚本装载顺序：工具 → 数据 → 组件 → 服务 → 模块 → 路由 → 启动 ============ -->
+<script src="./js/utils/util.js"></script>
+<script src="./js/utils/icons.js"></script>
+
+<script src="./js/database/schema.js"></script>
+<script src="./js/database/db.js"></script>
+<script src="./js/database/migrations.js"></script>
+<script src="./js/database/repositories.js"></script>
+
+<script src="./js/components/ui.js"></script>
+<script src="./js/components/map.js"></script>
+<script src="./js/components/form.js"></script>
+
+<script src="./js/services/attachments.js"></script>
+<script src="./js/services/currency.js"></script>
+<script src="./js/services/validation.js"></script>
+<script src="./js/services/search.js"></script>
+<script src="./js/services/export.js"></script>
+<script src="./js/services/backup.js"></script>
+
+<script src="./js/modules/dashboard.js"></script>
+<script src="./js/modules/trips.js"></script>
+<script src="./js/modules/trip-detail.js"></script>
+<script src="./js/modules/trip-summary.js"></script>
+<script src="./js/modules/itinerary.js"></script>
+<script src="./js/modules/places.js"></script>
+<script src="./js/modules/routes.js"></script>
+<script src="./js/modules/transport.js"></script>
+<script src="./js/modules/accommodations.js"></script>
+<script src="./js/modules/bookings.js"></script>
+<script src="./js/modules/expenses.js"></script>
+<script src="./js/modules/packing.js"></script>
+<script src="./js/modules/todos.js"></script>
+<script src="./js/modules/diary.js"></script>
+<script src="./js/modules/media.js"></script>
+<script src="./js/modules/destinations.js"></script>
+<script src="./js/modules/guides.js"></script>
+<script src="./js/modules/safety.js"></script>
+<script src="./js/modules/templates.js"></script>
+<script src="./js/modules/statistics.js"></script>
+<script src="./js/modules/album.js"></script>
+<script src="./js/modules/archive.js"></script>
+<script src="./js/modules/search-page.js"></script>
+<script src="./js/modules/recycle.js"></script>
+<script src="./js/modules/settings.js"></script>
+<script src="./js/modules/backup-page.js"></script>
+<script src="./js/modules/library.js"></script>
+<script src="./js/modules/me.js"></script>
+
+<script src="./js/extras/inspiration.js"></script>
+<script src="./js/extras/checkins.js"></script>
+<script src="./js/extras/starmap.js"></script>
+<script src="./js/extras/journalbook.js"></script>
+<script src="./js/extras/memories.js"></script>
+<script src="./js/extras/documents.js"></script>
+<script src="./js/extras/phrasebook.js"></script>
+<script src="./js/extras/ai.js"></script>
+<script src="./js/extras/tools.js"></script>
+<script src="./js/extras/demo.js"></script>
+
+<script src="./js/router.js"></script>
+<script src="./js/app.js"></script>
+</body>
+</html>
